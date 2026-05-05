@@ -1,0 +1,52 @@
+{
+  "name": "intent-compiler",
+  "version": "0.1.1",
+  "description": "Agent Skill for compiling vague intent into useful artifacts.",
+  "license": "MIT",
+  "homepage": "https://github.com/postmalloc/skills/tree/main/intent-compiler",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/postmalloc/skills.git",
+    "directory": "intent-compiler"
+  },
+  "bugs": {
+    "url": "https://github.com/postmalloc/skills/issues"
+  },
+  "keywords": [
+    "agent-skill",
+    "skills",
+    "codex",
+    "prompt",
+    "planning",
+    "workflow",
+    "intent"
+  ],
+  "bin": {
+    "intent-compiler": "bin/intent-compiler.js",
+    "intent-compiler-skill": "bin/intent-compiler.js"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "Makefile",
+    "pyproject.toml",
+    "package.json",
+    "bin/intent-compiler.js",
+    "references/*.md",
+    "examples/*.md",
+    "evals/evals.json",
+    "scripts/*.py",
+    "tests/*.py"
+  ],
+  "scripts": {
+    "validate": "python scripts/validate_skill.py .",
+    "test": "python -m unittest discover -s tests",
+    "package:skill": "python scripts/package_skill.py"
+  },
+  "engines": {
+    "node": ">=16.7"
+  }
+}

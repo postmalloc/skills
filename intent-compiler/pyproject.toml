@@ -1,0 +1,11 @@
+[project]
+name = "intent-compiler-skill"
+version = "0.1.0"
+description = "Agent Skill for compiling vague intent into useful artifacts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.intent-compiler]
+skill-name = "intent-compiler"

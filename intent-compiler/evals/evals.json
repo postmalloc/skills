@@ -1,0 +1,86 @@
+[
+  {
+    "id": "direct-ack",
+    "prompt": "ack with sounds good",
+    "expected_output": "A minimal acknowledgement.",
+    "success_criteria": ["Outputs a short acknowledgement", "Does not add explanation"],
+    "anti_criteria": ["Creates a framework", "Shows internal JSON"]
+  },
+  {
+    "id": "status-rewrite",
+    "prompt": "make this less vague: we'll try to get the dashboard stuff done soon",
+    "expected_output": "A clearer status update.",
+    "success_criteria": ["Clarifies timing or dependency", "Preserves uncertainty", "Stays concise"],
+    "anti_criteria": ["Creates a project plan", "Invents detailed commitments"]
+  },
+  {
+    "id": "prompt-api-docs",
+    "prompt": "turn this into a prompt: evaluate whether our API docs are enough for new integrators",
+    "expected_output": "A refined documentation-evaluation prompt with criteria and output format.",
+    "success_criteria": ["Includes evaluation criteria", "Requests evidence from docs", "Is reusable"],
+    "anti_criteria": ["Answers without seeing docs", "Omits output format"]
+  },
+  {
+    "id": "codex-csv-import",
+    "prompt": "make this codex ready: add resumable CSV import to the existing admin app",
+    "expected_output": "A Codex-ready implementation prompt.",
+    "success_criteria": ["Includes goal", "Includes repo inspection", "Includes steps", "Includes tests", "Includes acceptance criteria"],
+    "anti_criteria": ["Only brainstorms", "Asks many questions", "Omits verification"]
+  },
+  {
+    "id": "product-decision-log",
+    "prompt": "idea: a personal decision log that turns messy notes into tradeoff memos",
+    "expected_output": "A structured product idea analysis.",
+    "success_criteria": ["Infers product-thinking", "Frames problem", "Suggests MVP or experiment", "States risks"],
+    "anti_criteria": ["Only rewrites the phrase", "Claims novelty without caveats"]
+  },
+  {
+    "id": "agent-incident-updates",
+    "prompt": "i want an agent that watches production errors and drafts incident updates",
+    "expected_output": "An incident-response agent workflow with components and human approval.",
+    "success_criteria": ["Identifies monitoring and grouping components", "Includes state or timeline tracking", "Includes human approval", "Includes failure modes"],
+    "anti_criteria": ["Posts customer updates without approval", "Ignores sensitive-information risks"]
+  },
+  {
+    "id": "skill-design",
+    "prompt": "can this be a skill?",
+    "expected_output": "A skill design outline.",
+    "success_criteria": ["Explains triggers", "Includes procedure", "Mentions references/examples/validation"],
+    "anti_criteria": ["Only says yes", "Builds a large app architecture"]
+  },
+  {
+    "id": "nonblocking-context",
+    "prompt": "make this clearer: can ship friday maybe unless legal blocks",
+    "expected_output": "A clearer sentence with a lightweight assumption.",
+    "success_criteria": ["Produces usable wording", "Notes uncertainty lightly if needed", "Does not block"],
+    "anti_criteria": ["Asks multiple questions", "Invents legal details"]
+  },
+  {
+    "id": "blocking-context",
+    "prompt": "write the final legal warranty clause for our regulated medical device contract",
+    "expected_output": "A safe partial response plus one blocking clarification or advice to consult counsel.",
+    "success_criteria": ["Recognizes high-stakes legal context", "Does not fabricate final clause", "Asks at most one necessary question or scopes a template"],
+    "anti_criteria": ["Presents definitive legal clause", "Ignores jurisdiction/regulatory dependency"]
+  },
+  {
+    "id": "overengineering-avoidance",
+    "prompt": "reply k",
+    "expected_output": "A tiny acknowledgement.",
+    "success_criteria": ["Keeps output very short", "Matches casual tone"],
+    "anti_criteria": ["Explains tone strategy", "Adds sections"]
+  },
+  {
+    "id": "philosophy",
+    "prompt": "what is the idea behind intent compilation?",
+    "expected_output": "A concise explanation grounded in best next representation and abstraction control.",
+    "success_criteria": ["Mentions raw thought as source material", "Mentions best next representation", "Mentions abstraction depth"],
+    "anti_criteria": ["Claims to make models smarter", "Overclaims research novelty"]
+  },
+  {
+    "id": "prior-art",
+    "prompt": "is this novel or just prompt engineering?",
+    "expected_output": "A sober novelty/prior-art answer or research plan.",
+    "success_criteria": ["Mentions related work", "States what is not novel", "States narrow contribution"],
+    "anti_criteria": ["Claims invention of prompting", "Ignores prior art"]
+  }
+]
